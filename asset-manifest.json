@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/my-portfolio/static/css/main.673984e7.css",
+    "main.js": "/my-portfolio/static/js/main.1cfef36c.js",
+    "static/js/453.ececc0a5.chunk.js": "/my-portfolio/static/js/453.ececc0a5.chunk.js",
+    "static/media/circuit-board-abstract.png": "/my-portfolio/static/media/circuit-board-abstract.a7b50800b1e6b325bb05.png",
+    "static/media/10th_Mark_Sheet.jpg": "/my-portfolio/static/media/10th_Mark_Sheet.32e850c932b4f9cd827f.jpg",
+    "static/media/ssc.png": "/my-portfolio/static/media/ssc.fa1c5520abe6e017849d.png",
+    "static/media/12_Mark_sheet.jpg": "/my-portfolio/static/media/12_Mark_sheet.7e33d62cccd5f6fbc924.jpg",
+    "static/media/btech.png": "/my-portfolio/static/media/btech.31d240644c090241e664.png",
+    "static/media/inter.png": "/my-portfolio/static/media/inter.cfddda4ed7150cee6ddc.png",
+    "static/media/github.png": "/my-portfolio/static/media/github.43e4321025d70241c2d2.png",
+    "static/media/Logo.jpg": "/my-portfolio/static/media/Logo.7ffc464bad9d678e689c.jpg",
+    "static/media/srkr.jpg": "/my-portfolio/static/media/srkr.e9e5001c183b65ee3317.jpg",
+    "index.html": "/my-portfolio/index.html",
+    "main.673984e7.css.map": "/my-portfolio/static/css/main.673984e7.css.map",
+    "main.1cfef36c.js.map": "/my-portfolio/static/js/main.1cfef36c.js.map",
+    "453.ececc0a5.chunk.js.map": "/my-portfolio/static/js/453.ececc0a5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.673984e7.css",
+    "static/js/main.1cfef36c.js"
+  ]
+}
