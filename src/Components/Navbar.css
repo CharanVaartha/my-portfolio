@@ -1,0 +1,98 @@
+/* Navbar.css */
+.navigation {
+    background-color: rgba(10, 25, 47, 0.95); /* Semi-transparent dark navy */
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.navigation #nav { /* Your portfolio logo */
+    height: 50px; /* Adjust as needed */
+    width: auto;
+    border-radius: 50%; /* If it's a circular logo */
+    object-fit: cover;
+}
+
+.navigation div:nth-child(2) { /* Nav links container */
+    display: flex;
+    gap: 1.5rem;
+}
+
+.navigation button {
+    background: none;
+    border: none;
+    color: var(--secondary-color);
+    font-size: 1rem;
+    font-family: var(--font-mono);
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    position: relative;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.navigation button:hover {
+    color: var(--primary-color);
+    transform: translateY(-3px);
+}
+
+.navigation button::after { /* Underline effect on hover */
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 2px;
+    background-color: var(--primary-color);
+    transition: width 0.3s ease;
+}
+
+.navigation button:hover::after {
+    width: 100%;
+}
+
+.navigation p { /* "My Portfolio" text */
+    font-family: var(--font-mono);
+    color: var(--primary-color);
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+/* Navbar.css */
+
+/* Tablet/Mobile Adjustments */
+@media (max-width: 768px) {
+    .navigation {
+        flex-direction: column; /* Stack items vertically */
+        padding: 1rem;
+        position: static; /* Often better to make it scrollable on mobile */
+        height: auto;
+    }
+
+    .navigation #nav {
+        margin-bottom: 0.5rem;
+    }
+
+    .navigation div:nth-child(2) { /* Nav links container */
+        flex-wrap: wrap; /* Allows buttons to wrap to the next line */
+        justify-content: center;
+        gap: 0.5rem; /* Reduced gap for smaller screens */
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    .navigation button {
+        font-size: 0.9rem;
+        padding: 0.5rem 0.8rem;
+    }
+
+    .navigation p { /* "My Portfolio" text */
+        font-size: 1rem;
+        margin-top: 0.5rem;
+    }
+}

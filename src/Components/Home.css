@@ -1,0 +1,125 @@
+/* Home.css (Finalized and Responsive) */
+
+/* --- Desktop Styles (Flex Row) --- */
+.about {
+    min-height: calc(100vh - 80px); 
+    display: flex;
+    /* Use 'row' for desktop to place text and image side-by-side */
+    flex-direction: row; 
+    align-items: center;
+    justify-content: space-around; /* Distributes content horizontally */
+    text-align: left; /* Default text alignment for the text block */
+    padding: 6rem 2rem;
+    max-width: 1200px; /* Use the global max-width */
+    margin: 0 auto;
+}
+
+.about-text-container {
+    max-width: 50%; /* Limit text width so it doesn't crowd the image */
+}
+
+/* Primary Heading/Greeting */
+.about h3 {
+    font-size: 3.5rem;
+    margin-bottom: 0.5rem; /* Reduced margin */
+    color: var(--secondary-color); /* Use light color for the main text */
+    font-family: var(--font-sans);
+    line-height: 1.2;
+}
+
+/* Highlighted Name/Accent */
+.highlight-name {
+    color: var(--primary-color); /* The teal accent color */
+}
+
+/* Catchy Intro Line (if you add this element) */
+.home-intro {
+    font-size: 1.5rem;
+    color: var(--tertiary-color);
+    margin-bottom: 2rem;
+    font-family: var(--font-mono);
+    display: block; /* Ensure it takes its own line */
+}
+
+/* Profile Picture */
+.about #logo { 
+    width: 250px; /* Slightly larger image for impact */
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 4rem; /* Spacing between text and image */
+    border: 4px solid var(--primary-color);
+    box-shadow: 0 0 25px rgba(100, 255, 218, 0.5); /* Stronger glow */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about #logo:hover {
+    transform: scale(1.05);
+}
+
+/* Main Paragraph Container */
+.about p {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: var(--tertiary-color);
+    /* Set a reasonable max-width for the paragraph */
+    max-width: 600px; 
+    text-align: justify;
+    background-color: var(--card-background); 
+    padding: 2rem;
+    /* --- PROFESSIONAL FIX: Use standard border radius --- */
+    border-radius: 8px; 
+    border-left: 5px solid var(--primary-color); /* Strong accent line */
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+    margin-top: 2rem;
+}
+
+
+/* --- Mobile Responsiveness (Screen < 768px) --- */
+@media (max-width: 992px) {
+    /* Stack content vertically on smaller screens */
+    .about {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center; /* Center everything when stacked */
+        padding: 4rem 1rem;
+    }
+    
+    .about-text-container {
+        max-width: 100%; /* Allow text block to use full width */
+    }
+
+    .about #logo {
+        width: 150px;
+        height: 150px;
+        margin: 2rem auto; /* Center the image and add vertical spacing */
+        order: -1; /* Place the image *before* the text on mobile */
+    }
+    
+    .about h3 {
+        font-size: 2.5rem;
+        margin-top: 1rem;
+    }
+    
+    .home-intro {
+        font-size: 1.2rem;
+    }
+
+    .about p {
+        font-size: 1rem;
+        padding: 1.5rem;
+        text-align: left; /* Keep long text left-aligned for reading flow */
+        border-radius: 6px;
+        margin-top: 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .about h3 {
+        font-size: 2rem;
+    }
+    .about #logo {
+        width: 100px;
+        height: 100px;
+    }
+}

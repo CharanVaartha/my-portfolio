@@ -1,0 +1,112 @@
+/* Project.css */
+.project-part {
+    padding: 80px 20px; /* Adjust padding-top for navbar */
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.project-part h2 {
+    composes: section-title from './App.css'; /* Reuse global title style */
+    margin-top: 2rem;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2.5rem;
+}
+
+.project-card {
+    background-color: var(--card-background);
+    border-radius: 10px;
+    padding: 2.5rem;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--border-color);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Pushes content and overview apart if needed */
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+}
+
+.project-card h3 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 0.5rem;
+    font-family: var(--font-sans);
+}
+
+.project-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.project-card li {
+    font-size: 1.1rem;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+.project-card li strong {
+    color: var(--secondary-color);
+    margin-right: 0.5rem;
+}
+
+.project-card li span {
+    color: var(--tertiary-color);
+    display: inline-block; /* Ensures text wraps correctly */
+}
+
+/* Specific styling for Project Overview text */
+.project-card li:last-child span {
+    margin-top: 0.5rem;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .project-grid {
+        grid-template-columns: 1fr; /* Stack projects on small screens */
+    }
+    .project-card {
+        padding: 1.5rem;
+    }
+    .project-card h3 {
+        font-size: 1.7rem;
+    }
+    .project-card li {
+        font-size: 1rem;
+    }
+}
+/* Project.css and Internship.css (Apply to both files) */
+
+@media (max-width: 768px) {
+    /* For Project.css only: Force single column layout */
+    .project-grid {
+        grid-template-columns: 1fr; /* Ensures one card per row */
+        gap: 1.5rem;
+    }
+    
+    .project-card, .internship-card {
+        padding: 1.5rem;
+    }
+
+    .project-card h3, .internship-card h3 {
+        font-size: 1.4rem;
+    }
+
+    .project-card li strong {
+        width: 90px; /* Reduce label width */
+    }
+
+    .project-card li span, .internship-card li span {
+        font-size: 1rem;
+    }
+}
